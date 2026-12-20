@@ -100,7 +100,7 @@ using the HTTP service.
 
 ### Internal Office Website
 
-![Office Website](Project%20Screenshots/Office_Website.png)
+![Office Website](Project%20Screenshots/Office_website.png)
 
 ## Network Testing and Verification
 
